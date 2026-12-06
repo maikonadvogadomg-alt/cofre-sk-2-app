@@ -1,0 +1,26 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<style id="tela-firme">html,body{max-width:100%;overflow-x:hidden;touch-action:pan-x pan-y}html,body,*{overscroll-behavior:none}</style><title>Passo a passo do Neon</title><link rel="stylesheet" href="estilo.css"></head><body><div class="w">
+<h1>📖 Ligar o Cofre SK ao Neon</h1>
+<p class="mut">Uma vez só. As telas do Neon são em inglês: aqui está o que tocar, com o nome em inglês entre aspas.</p>
+<div class="cx"><b>1. Projeto novo (na sua conta que já existe)</b><ol>
+<li>Entre em <b>console.neon.tech</b> com a sua conta de sempre (não precisa conta nova).</li>
+<li>Toque em <b>"New Project"</b>. Nome: <code>sk-conta</code>. Região: a mais perto (ex.: "AWS US East"). Toque em <b>"Create"</b>.</li></ol></div>
+<div class="cx"><b>2. Ligar o login (Auth)</b><ol>
+<li>No menu do projeto, toque em <b>"Auth"</b> e depois em <b>"Enable Neon Auth"</b>.</li>
+<li>Deixe ligado o login por <b>"Email and password"</b>.</li>
+<li>Em <b>"Settings"</b> → <b>"Trusted domains"</b>, adicione o endereço onde o Cofre vai abrir. Ex.: <code>https://SEU-USUARIO.github.io</code> (e, para o APK, <code>https://localhost</code>).</li>
+<li>Copie o <b>"Auth URL"</b> (termina em <code>/auth</code>).</li></ol></div>
+<div class="cx"><b>3. Ligar as tabelas pela internet (Data API)</b><ol>
+<li>Toque em <b>"Postgres database"</b> → <b>"Data API"</b>.</li>
+<li>Marque <b>"Use Neon Auth"</b> e deixe marcado <b>"Grant public schema access"</b>. Toque em <b>"Enable Data API"</b>.</li>
+<li>Copie o endereço do <b>Data API</b> (termina em <code>/rest/v1</code>).</li></ol></div>
+<div class="cx"><b>4. Criar as tabelas</b><ol>
+<li>Toque em <b>"SQL Editor"</b>.</li>
+<li>No Cofre, toque em <b>📋 Copiar o SQL das tabelas</b>, cole lá e toque em <b>"Run"</b>.</li>
+<li>Volte em <b>"Data API"</b> e toque em <b>"Refresh schema cache"</b>.</li></ol></div>
+<div class="cx"><b>5. No Cofre</b><ol>
+<li>Cole os 2 endereços e toque em <b>💾 Guardar e testar</b>.</li>
+<li>Toque em <b>⬇ Baixar config.js pronto</b> e troque o <code>config.js</code> do app por ele (no GitHub). Pronto: dali em diante, em qualquer aparelho, só o e-mail e a senha.</li>
+<li>Crie a conta, guarde uma chave de teste, escreva uma anotação — e entre no outro aparelho para ver se aparece.</li></ol></div>
+<p class="mut">Os 2 endereços não são senha: sozinhos não abrem nada. Quem abre é o seu e-mail + senha, e cada um só vê o que é seu.</p>
+<p><a class="bt" href="./">← Voltar ao Cofre</a></p></div></body></html>

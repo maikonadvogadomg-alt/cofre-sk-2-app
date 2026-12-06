@@ -1,0 +1,28 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<style id="tela-firme">html,body{max-width:100%;overflow-x:hidden;touch-action:pan-x pan-y}html,body,*{overscroll-behavior:none}</style>
+<title>Cofre SK</title><link rel="stylesheet" href="estilo.css">  <!-- PWA:inicio (gerado pelo Mini SK — pode refazer no painel 📱 PWA) -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a7a3d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cofre SK">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+      addEventListener('load', function () { navigator.serviceWorker.register('service-worker.js').catch(function (e) { console.warn('Service worker:', e); }); });
+    }
+  </script>
+  <!-- PWA:fim -->
+</head>
+<body><div class="w">
+<header><h1>🔐 Cofre SK</h1><span class="chip" id="quem"></span><button class="bt pq" id="sair" hidden>Sair</button></header>
+<p class="mut" id="sub">Teste do login com e-mail e senha: as suas chaves e anotações ficam no seu banco (Neon) e aparecem igualzinho no celular e no computador.</p>
+<section id="t-config" hidden></section>
+<section id="t-login" hidden></section>
+<section id="t-cofre" hidden></section>
+<p class="mut" id="status"></p>
+</div><script src="config.js"></script><script src="conta.js"></script><script src="app.js"></script></body></html>

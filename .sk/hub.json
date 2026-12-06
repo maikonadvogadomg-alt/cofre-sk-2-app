@@ -1,0 +1,26 @@
+{
+  "titulo": "cofre-sk (2)",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "index.html",
+      "nome": "Cofre SK",
+      "desc": "",
+      "on": true,
+      "icone": "icone.svg",
+      "emoji": "🛡️"
+    },
+    {
+      "path": "passo-a-passo.html",
+      "nome": "Passo a passo do Neon",
+      "desc": "",
+      "on": false,
+      "icone": "icons/icon-192.png",
+      "emoji": "📂"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "escuro",
+  "links": []
+}
